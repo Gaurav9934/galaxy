@@ -205,7 +205,7 @@ trap 'kill "$CLOCK_PID" 2>/dev/null || true; [ -n "$SUBS_PID" ] && kill "$SUBS_P
 #############################################
 # Static panel text (unchanged across videos)
 #############################################
-printf 'J A M E S   W E B B'              > "$ASSET_DIR/title1.txt"
+printf 'D E E P   S P A C E'              > "$ASSET_DIR/title1.txt"
 printf 'S P A C E   T E L E S C O P E'    > "$ASSET_DIR/title2.txt"
 printf "T O D A Y ' S   D I S C O V E R Y" > "$ASSET_DIR/header.txt"
 printf 'DEEP SPACE REPORT'                > "$ASSET_DIR/eyebrow.txt"
